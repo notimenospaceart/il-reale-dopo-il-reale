@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#141414">
+<title>Il reale dopo il reale · Dioramare</title>
+<link rel="icon" href="segno.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500&family=EB+Garamond:ital,wght@0,400;1,400&display=swap">
+<style>
+:root{
+  --nero:#141414; --nero-2:#1b1c1a; --carta:#e6e1d5; --grigio:#9a9890; --filo:#3a3a36; --oro:#d1a84b; --err:#d97a6a;
+  --f-body:"EB Garamond",Garamond,"Hoefler Text","Iowan Old Style",Georgia,"Times New Roman",serif;
+  --f-ui:"Archivo",-apple-system,BlinkMacSystemFont,"Helvetica Neue","Segoe UI",Arial,sans-serif;
+  color-scheme:dark;
+}
+/* sempre scura: è il nero opaco del mondo («Nero opaco», #141414) */
+*{box-sizing:border-box}
+html,body{min-height:100%}
+body{margin:0;background:var(--nero);color:var(--carta);font-family:var(--f-ui);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;
+  padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+[hidden]{display:none!important}
+main{max-width:620px;margin:0 auto;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;justify-content:center;gap:34px;
+  padding-block:max(48px,env(safe-area-inset-top,0px)) max(48px,env(safe-area-inset-bottom,0px))}
+.segno{width:26px;height:auto;display:block}
+.ed{margin:22px 0 0;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--grigio)}
+h1{margin:10px 0 0;font-family:var(--f-body);font-weight:400;font-size:clamp(40px,8vw,64px);line-height:1.02;text-wrap:balance}
+.lead{margin:0;font-family:var(--f-body);font-size:20px;line-height:1.5;max-width:32em}
+.lead + .lead{color:var(--grigio);font-size:18px}
+.azioni{display:flex;flex-wrap:wrap;gap:10px}
+.b{display:inline-flex;align-items:center;justify-content:center;height:46px;padding:0 20px;border-radius:6px;border:1px solid var(--filo);background:none;color:var(--carta);
+  font-family:var(--f-ui);font-size:14px;font-weight:500;text-decoration:none;cursor:pointer;white-space:nowrap}
+.b:hover{border-color:var(--grigio)}
+.b.pieno{background:var(--carta);border-color:var(--carta);color:var(--nero)}
+.b.pieno:hover{opacity:.92}
+.b:disabled{opacity:.55;cursor:default}
+form{display:flex;flex-direction:column;gap:8px;max-width:420px}
+label{font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--grigio)}
+.riga{display:flex;gap:8px}
+input{flex:1;min-width:0;height:46px;padding:0 14px;background:var(--nero-2);color:var(--carta);border:1px solid var(--filo);border-radius:6px;font-family:var(--f-ui);font-size:16px;letter-spacing:.04em}
+input:focus{outline:2px solid var(--oro);outline-offset:1px;border-color:var(--oro)}
+.v{height:46px;padding:0 12px;border-radius:6px;border:1px solid var(--filo);background:none;color:var(--grigio);font-family:var(--f-ui);font-size:12.5px;cursor:pointer}
+:focus-visible{outline:2px solid var(--oro);outline-offset:2px}
+.msg{min-height:1.5em;margin:0;font-size:13.5px;color:var(--grigio)}
+.msg.e{color:var(--err)}
+.nota{margin:0;font-size:13px;color:var(--grigio)}
+.nota a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
+@keyframes sc{20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+.sc{animation:sc .32s}
+@media (prefers-reduced-motion: reduce){.sc{animation:none}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img class="segno" src="segno.svg" alt="" width="26" height="40">
+    <p class="ed">Dioramare · Un mondo di scarto · M. Ritter</p>
+    <h1>Il reale dopo il reale</h1>
+  </header>
+  <p class="lead">Il mondo di Dioramare in tre dimensioni: i 49 luoghi del romanzo, i piani di realtà e le 24 formule di Capire. Ogni luogo mostra la sua pagina e la sua frase.</p>
+  <p class="lead">Accanto al mondo, la Verifica con i rimandi alle pagine e la Pianta delle stanze.</p>
+
+  <form id="f" autocomplete="off" novalidate>
+    <label for="k">Key Pass</label>
+    <div class="riga">
+      <input id="k" name="keypass" type="password" inputmode="text" autocapitalize="none" autocorrect="off" spellcheck="false" autocomplete="off" enterkeyhint="go" aria-describedby="m">
+      <button type="button" class="v" id="v" aria-pressed="false">Mostra</button>
+    </div>
+  </form>
+
+  <div class="azioni">
+    <button type="button" class="b pieno" data-va="Dioramare.html">Entra nel mondo</button>
+    <button type="button" class="b" data-va="Dioramare-Verifica.html">Verifica</button>
+    <button type="button" class="b" data-va="Dioramare-Pianta.pdf">Pianta (PDF)</button>
+  </div>
+  <p class="msg" id="m" role="status" aria-live="polite">Il mondo è per chi possiede il libro: si entra con il Key Pass.</p>
+
+  <p class="nota">Il libro è su <a href="https://www.amazon.it/Dioramare-mondo-scarto-M-Ritter-ebook/dp/B0F968PHKY" target="_blank" rel="noopener">Amazon</a>, in volume e in e-book.</p>
+</main>
+<script>
+(() => {
+  "use strict";
+  const $ = (s) => document.querySelector(s);
+  const f = $("#f"), k = $("#k"), m = $("#m"), v = $("#v");
+  const bottoni = Array.from(document.querySelectorAll("[data-va]"));
+  const say = (t, e) => { m.textContent = t || ""; m.classList.toggle("e", !!e); };
+  const SW = "app/sw.js", AP = "app/";
+  let aperto = false;
+
+  const db = () => new Promise((res, rej) => { const r = indexedDB.open("reale-kp", 1); r.onupgradeneeded = () => r.result.createObjectStore("s"); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
+  const idb = async (mode, fn) => { const d = await db(); return new Promise((res, rej) => { const t = d.transaction("s", mode), s = t.objectStore("s"); const q = fn(s); t.oncomplete = () => res(q && q.result); t.onerror = () => rej(t.error); }); };
+  const saved = () => idb("readonly", (s) => s.get("st")).catch(() => null);
+  const store = (st) => idb("readwrite", (s) => s.put(st, "st"));
+  const clear = () => idb("readwrite", (s) => s.clear()).catch(() => {});
+
+  const norm = (s) => s.normalize("NFC").trim().toLowerCase();
+  const u8 = (b) => new Uint8Array(b);
+  /* la chiave si conserva come byte: Safari (iPhone) non rilegge una CryptoKey salvata dentro il lettore */
+  async function derive(pass, salt, iter) {
+    const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(norm(pass)), "PBKDF2", false, ["deriveBits"]);
+    const raw = u8(await crypto.subtle.deriveBits({ name: "PBKDF2", salt, iterations: iter, hash: "SHA-256" }, base, 256));
+    const key = await crypto.subtle.importKey("raw", raw, "AES-GCM", false, ["decrypt"]);
+    return { raw, key };
+  }
+  async function install() {
+    if (!("serviceWorker" in navigator) || !window.crypto || !crypto.subtle) throw new Error("nosw");
+    const reg = await navigator.serviceWorker.register(SW, { scope: AP });
+    const w = reg.installing || reg.waiting || reg.active;
+    if (w && w.state !== "activated") await new Promise((res, rej) => {
+      const t = setTimeout(() => rej(new Error("nosw")), 20000);
+      w.addEventListener("statechange", () => { if (w.state === "activated") { clearTimeout(t); res(); } else if (w.state === "redundant") { clearTimeout(t); rej(new Error("nosw")); } });
+    });
+  }
+  const mostraAperto = () => { aperto = true; f.hidden = true; say("Key Pass attivo su questo dispositivo."); };
+  const vai = (dove) => { location.href = AP + dove; };
+
+  async function boot() {
+    if (/[?&]k=/.test(location.search)) { await clear(); try { history.replaceState(null, "", location.pathname); } catch (_) {} say("Inserisci il Key Pass per entrare."); return; }
+    const st = await saved();
+    if (st && st.raw) { try { await install(); mostraAperto(); } catch (_) {} }
+  }
+
+  async function sblocca(dove) {
+    const pass = k.value;
+    if (!norm(pass)) { say("Inserisci il Key Pass per entrare.", true); k.focus(); return; }
+    bottoni.forEach((b) => (b.disabled = true)); say("Verifico il Key Pass…");
+    try {
+      if (!("serviceWorker" in navigator) || !window.crypto || !crypto.subtle) throw new Error("nosw");
+      const r = await fetch("d/m.bin", { cache: "no-store" });
+      if (!r.ok) throw new Error("rete");
+      const b = u8(await r.arrayBuffer());
+      const dv = new DataView(b.buffer, b.byteOffset, b.byteLength);
+      if (b.length < 60 || String.fromCharCode(b[0], b[1], b[2], b[3]) !== "DKP1") throw new Error("rete");
+      const { raw, key } = await derive(pass, b.subarray(8, 24), dv.getUint32(4));
+      let man;
+      try {
+        const p = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b.subarray(24, 36), additionalData: new TextEncoder().encode("m") }, key, b.subarray(36));
+        man = JSON.parse(new TextDecoder().decode(p));
+      } catch (_) {
+        say("Key Pass non valido.", true); f.classList.remove("sc"); void f.offsetWidth; f.classList.add("sc"); k.select();
+        bottoni.forEach((b) => (b.disabled = false)); return;
+      }
+      say(dove === "Dioramare.html" ? "Apro il mondo… La prima volta servono alcuni secondi." : "Apro…");
+      await clear();
+      await store({ raw, man });
+      await install();
+      vai(dove);
+    } catch (e) {
+      bottoni.forEach((b) => (b.disabled = false));
+      if (e && e.message === "nosw") say("Questo browser non può aprire il mondo. Serve una finestra normale (non privata) di Safari, Chrome, Edge o Firefox aggiornati.", true);
+      else if (e && e.message === "rete") say("Non riesco a raggiungere il mondo. Controlla la connessione e riprova.", true);
+      else say("Qualcosa non ha funzionato. Riprova tra un momento.", true);
+    }
+  }
+
+  bottoni.forEach((b) => b.addEventListener("click", () => {
+    if (aperto) { if (b.dataset.va === "Dioramare.html") say("Apro il mondo… La prima volta servono alcuni secondi."); vai(b.dataset.va); }
+    else sblocca(b.dataset.va);
+  }));
+  f.addEventListener("submit", (ev) => { ev.preventDefault(); sblocca("Dioramare.html"); });
+  v.addEventListener("click", () => { const s = k.type === "password"; k.type = s ? "text" : "password"; v.textContent = s ? "Nascondi" : "Mostra"; v.setAttribute("aria-pressed", String(s)); k.focus(); });
+  window.addEventListener("pageshow", () => bottoni.forEach((b) => (b.disabled = false)));
+  boot();
+})();
+</script>
+</body>
+</html>
