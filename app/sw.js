@@ -1,5 +1,5 @@
 /* Il reale dopo il reale · lettore */
-const BUILD = "595e6929e5";
+const BUILD = "08369fef6d";
 const BLOBS = "reale-blob";
 const SCOPE = self.registration.scope;
 const BASE = new URL("../d/", SCOPE).href;
